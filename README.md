@@ -45,4 +45,5 @@ Giải nén vào thư mục riêng, mở bằng VS Code, chạy index.html với
     git push
     git rev-parse HEAD
 
-Bật GitHub Pages từ branch main, thư mục root nếu giảng viên yêu cầu; nộp link repo, link trang (nếu có) và commit SHA cuối trước thời điểm kết thúc quy định. Giảng viên chấm theo phiên bản đã nộp trước hạn. Chuẩn bị giải thích hoặc sửa nhỏ tại chỗ khi được yêu cầu.
+Bật GitHub Pages từ branch main, thư mục root nếu giảng viên yêu cầu; nộp link repo, link trang (nếu có) và commit SHA cuối trước thời điểm kết thúc quy định. Giảng viên chấm theo phiên bản đã nộp trước hạn. Chuẩn bị giải thích hoặc sửa nhỏ tại chỗ khi được yêu cầu.up date
+
